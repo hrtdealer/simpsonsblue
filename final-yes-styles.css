@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  color: #fff;
+}
+
+#scene-container {
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.save-point-dialogue {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.save-point-dialogue[hidden] {
+  display: none;
+}
+
+.save-point-dialogue-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1.25rem;
+  width: min(1200px, 100%);
+  min-height: min(420px, 65vh);
+  padding: 6rem 4rem 3.5rem 7rem;
+  transform: translateY(-10rem);
+  border: 0;
+  background-image: url('dmi8yjk-5654873c-c86b-4a47-9abc-4fcb9ae27631.png');
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.save-point-dialogue-actions {
+  display: flex;
+  align-self: flex-start;
+  justify-content: flex-start;
+}
+
+.save-point-dialogue-actions[hidden] {
+  display: none;
+}
+
+.save-point-dialogue-actions a {
+  display: inline-block;
+  margin-top: 1rem;
+  margin-left: 6rem;
+  padding: 0.25rem 1rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: 400 2.8rem "VT323", "Courier New", monospace;
+  cursor: url('menu-cursor-small.png') 16 16, pointer;
+  text-decoration: none;
+}
+
+.save-point-dialogue-actions a:focus-visible {
+  outline: none;
+}
+
+.save-point-dialogue-box:focus-visible {
+  outline: none;
+}
+
+.save-point-dialogue-box p {
+  min-height: 3em;
+  margin: 0;
+  color: #fff;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: 2.8rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  text-align: left;
+  white-space: pre-wrap;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+#save-point-message {
+  position: relative;
+}
+
+.save-point-marker {
+  position: absolute;
+  top: 0;
+  left: -0.8em;
+}
+
+@media (max-width: 600px) {
+  .save-point-dialogue {
+    padding: 1rem;
+  }
+
+  .save-point-dialogue-box {
+    min-height: min(280px, 55vh);
+    padding: 7rem 2rem 2rem;
+    background-size: contain;
+  }
+
+  .save-point-dialogue-box p {
+    font-size: 2rem;
+  }
+
+  .save-point-dialogue-actions a {
+    font-size: 2rem;
+    margin-top: 0;
+  }
+}

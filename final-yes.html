@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>#DARK_PLACE_TEMP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="final-yes-styles.css" />
+  </head>
+  <body>
+    <div id="scene-container" aria-label="3D environment"></div>
+    <div id="save-point-dialogue" class="save-point-dialogue" role="dialog" aria-modal="true" aria-label="Save point dialogue" hidden>
+      <div class="save-point-dialogue-box" tabindex="-1">
+        <p id="save-point-message"><span class="save-point-marker" aria-hidden="true">*</span>Knowing he is still here in some way fills you with determination.</p>
+        <p id="save-point-prompt" hidden>VISITOR                         LVL ##    ##:##:##ㅤ  #######</p>
+        <div id="save-point-actions" class="save-point-dialogue-actions" hidden>
+          <a id="save-point-save" href="save-page.html">Save</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+    <script src="final-yes-script.js?v=save-page"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Save</title>
+    <link rel="stylesheet" href="save-page.css" />
+  </head>
+  <body>
+    <!-- The script chooses the room image for this visit. -->
+    <img id="direction-image" alt="Random view of a wooden room" />
+    <!-- Transparent edge buttons provide the maze directions. -->
+    <nav id="direction-controls" aria-label="Direction controls">
+      <button type="button" data-direction="LEFT" aria-label="Left"></button>
+      <button type="button" data-direction="RIGHT" aria-label="Right"></button>
+      <button type="button" data-direction="FORWARD" aria-label="Forward"></button>
+      <button type="button" data-direction="BACK" aria-label="Back"></button>
+    </nav>
+    <img id="curtain-image" src="curtain.png" alt="" aria-hidden="true" />
+    <script src="save-page.js?v=ending-audio-guard"></script>
+  </body>
+</html>

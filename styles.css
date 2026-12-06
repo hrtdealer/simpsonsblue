@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.page-shell {
+  width: 100%;
+  min-height: 100vh;
+  background: #000;
+}
+
+.hero-image-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 3.5rem;
+  background: #000;
+}
+
+.hero-image-wrap img {
+  display: block;
+  margin: 0 auto;
+  width: 212px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  image-rendering: auto;
+  cursor: pointer;
+}
+
+.dialogue-overlay {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1100px, calc(100vw - 2rem));
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 20;
+}
+
+.dialogue-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.dialogue-box {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  border: 5px solid #fff;
+  border-radius: 0;
+  min-height: 260px;
+  padding: 2.5rem 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1.25rem;
+}
+
+#dialogue-text {
+  margin: 0 0 0 1em;
+  color: #fff;
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.2vw, 2.2rem);
+  line-height: 1.5;
+  min-height: 3em;
+  white-space: pre-wrap;
+  text-align: left;
+  font-family: "VT323", "Courier New", monospace;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+#dialogue-text.has-marker {
+  position: relative;
+}
+
+#dialogue-text.has-marker::before {
+  position: absolute;
+  top: 0;
+  left: -1.1em;
+  content: "*";
+}
+
+.dialogue-box {
+  cursor: pointer;
+}
+
+.dialogue-box:focus-visible {
+  outline: none;
+  outline-offset: 4px;
+}
+
+.dialogue-choices {
+  display: flex;
+  align-self: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.dialogue-choices[hidden] {
+  display: none;
+}
+
+.dialogue-choices button {
+  padding: 0.25rem 0.75rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: 400 2rem "VT323", "Courier New", monospace;
+  cursor: url('menu-cursor-small.png') 16 16, pointer;
+}
+
+.dialogue-choices button:focus-visible {
+  outline: none;
+}
+
+body.full-black::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #000;
+}
+
+.content {
+  min-height: 260vh;
+  background: #000;
+  padding: 2rem 1rem 0;
+}
+
+.main-page-text {
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  padding: 1rem 1.5rem;
+  color: #000;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  text-align: center;
+}
+
+.spacer {
+  height: 80vh;
+  background: #000;
+}
